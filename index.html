@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ulrich Bryand Tamouffe Teyo — DevSecOps &amp; Cybersecurity Engineer</title>
-<meta name="description" content="DevSecOps and cybersecurity engineer in Douala, Cameroon. Software engineering degree, 1+ year across DevSecOps and data engineering. Python, PyTorch, Docker, AWS, Kubernetes, Terraform. Open to relocation to Canada.">
+<meta name="description" content="DevSecOps and cybersecurity engineer. Author of mcp-scrutiny (PyPI), empirical MCP security research (514 servers), and upstream security PRs to OSSF Scorecard, Sigma and Falco. Open to relocation to Canada.">
 <meta name="theme-color" content="#0a0b0f">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,7 +20,7 @@
   --border-soft:#1a1e2a;
   --text:#e9edf5;
   --text-dim:#9aa3b8;
-  --text-faint:#5f6879;
+  --text-faint:#8690a6;
   --c1:#22d3ee;
   --c2:#6366f1;
   --c3:#a855f7;
@@ -39,7 +39,7 @@ html[data-theme="light"]{
   --border-soft:#eef1f6;
   --text:#0b0e15;
   --text-dim:#576072;
-  --text-faint:#8b93a4;
+  --text-faint:#687386;
   --glow:rgba(99,102,241,.12);
   --shadow:0 20px 50px -24px rgba(20,30,60,.28);
 }
@@ -295,6 +295,61 @@ h1 .grad{
 }
 html[data-theme="light"] .todo{color:#8a5b00}
 
+html[data-theme="light"] .link-arrow,
+html[data-theme="light"] .oss-link,
+html[data-theme="light"] .chip,
+html[data-theme="light"] .sec-num,
+html[data-theme="light"] .oss-note a{color:#0e7490}
+
+/* ---------- open source & terminal ---------- */
+.oss-grid{display:grid; gap:18px}
+@media(min-width:860px){.oss-grid{grid-template-columns:1fr 1fr}}
+.oss-card{padding:24px 26px}
+.oss-top{display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-bottom:12px}
+.repo-pill{
+  font-family:"JetBrains Mono",monospace; font-size:12px; font-weight:500; color:var(--text);
+  display:inline-flex; align-items:center; gap:8px;
+}
+.repo-pill svg{width:14px; height:14px; color:var(--text-faint); flex:none}
+.status-tag{
+  font-family:"JetBrains Mono",monospace; font-size:10.5px; font-weight:600; letter-spacing:.04em;
+  padding:3px 9px; border-radius:999px; white-space:nowrap;
+}
+.status-tag.open{color:#34d399; background:rgba(52,211,153,.1); border:1px solid rgba(52,211,153,.32)}
+.status-tag.draft{color:#fbbf24; background:rgba(251,191,36,.1); border:1px solid rgba(251,191,36,.32)}
+html[data-theme="light"] .status-tag.open{color:#047857; background:rgba(4,120,87,.08); border-color:rgba(4,120,87,.3)}
+html[data-theme="light"] .status-tag.draft{color:#92400e; background:rgba(146,64,14,.08); border-color:rgba(146,64,14,.3)}
+.oss-card h3{font-size:15.5px; font-weight:650; letter-spacing:-.015em; line-height:1.4; margin-bottom:8px}
+.oss-card p{font-size:13.5px; color:var(--text-dim); line-height:1.6; margin-bottom:14px}
+.oss-foot{display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap}
+.oss-foot .stack{margin:0}
+.oss-foot .stack span{font-size:10.5px; padding:2px 7px}
+.oss-link{font-family:"JetBrains Mono",monospace; font-size:12.5px; font-weight:600; color:var(--c1); display:inline-flex; align-items:center; gap:6px}
+.oss-link:hover{text-decoration:underline; text-underline-offset:4px}
+.oss-note{
+  margin-top:22px; padding:16px 22px; border:1px dashed var(--border); border-radius:14px;
+  font-size:13.5px; color:var(--text-dim); display:flex; flex-wrap:wrap; gap:6px 10px; align-items:center;
+}
+.oss-note a{color:var(--c1); font-weight:600}
+.oss-note a:hover{text-decoration:underline; text-underline-offset:3px}
+.term{
+  display:flex; align-items:center; justify-content:space-between; gap:12px;
+  background:#08090e; border:1px solid var(--border); border-radius:10px;
+  padding:10px 12px 10px 15px; margin-bottom:20px;
+  font-family:"JetBrains Mono",monospace; font-size:13px;
+}
+html[data-theme="light"] .term{background:#0e1016}
+.term code{color:#e9edf5; white-space:nowrap; overflow-x:auto}
+.term code .p{color:#22d3ee}
+.copy-btn{
+  border:1px solid #232838; background:#171a24; color:#9aa3b8; cursor:pointer;
+  font-family:"JetBrains Mono",monospace; font-size:11px; padding:5px 10px; border-radius:7px;
+  transition:all .2s ease; flex:none;
+}
+.copy-btn:hover{color:#22d3ee; border-color:#22d3ee}
+.card-actions{display:flex; flex-wrap:wrap; gap:20px; align-items:center}
+.card-actions .spacer{flex:1}
+
 /* ---------- footer ---------- */
 footer{position:relative; z-index:1; border-top:1px solid var(--border); padding:80px 0 56px; margin-top:40px}
 .foot-cta{font-size:clamp(28px,5vw,50px); font-weight:800; letter-spacing:-.04em; line-height:1.1; margin-bottom:22px}
@@ -338,8 +393,9 @@ footer{position:relative; z-index:1; border-top:1px solid var(--border); padding
     <span class="mark">B</span>
     <span>Bryand&nbsp;Tamouffe</span>
   </a>
-  <div class="nav-links">
+  <div class="nav-links" style="gap:24px">
     <a href="#projects"><span data-lang="en">Projects</span><span data-lang="fr" hidden>Projets</span></a>
+    <a href="#oss"><span data-lang="en">Open source</span><span data-lang="fr" hidden>Open source</span></a>
     <a href="#experience"><span data-lang="en">Experience</span><span data-lang="fr" hidden>Expérience</span></a>
     <a href="#skills"><span data-lang="en">Skills</span><span data-lang="fr" hidden>Compétences</span></a>
     <a href="#credentials"><span data-lang="en">Credentials</span><span data-lang="fr" hidden>Diplômes</span></a>
@@ -377,8 +433,8 @@ footer{position:relative; z-index:1; border-top:1px solid var(--border); padding
         </p>
 
         <p class="hero-pitch reveal" style="--d:240ms">
-          <span data-lang="en">I build tooling that detects and blocks attacks against LLM applications — and I <strong>ship it</strong>: tests, CI, Docker, and benchmarks that include the cases my model gets wrong.</span>
-          <span data-lang="fr" hidden>Je construis des outils qui détectent et bloquent les attaques contre les applications LLM — et je les <strong>livre vraiment</strong> : tests, CI, Docker, et des benchmarks qui incluent les cas que mon modèle rate.</span>
+          <span data-lang="en">I build security tooling for LLM and software supply-chain ecosystems — and I <strong>ship it in the open</strong>: mcp-scrutiny on PyPI, an empirical scan of 514 public MCP servers, and security PRs reviewed by the maintainers of OSSF Scorecard, Sigma and Falco.</span>
+          <span data-lang="fr" hidden>Je construis des outils de sécurité pour l'écosystème LLM et la chaîne d'approvisionnement logicielle — et je les <strong>publie réellement</strong> : mcp-scrutiny sur PyPI, une étude empirique sur 514 serveurs MCP publics, et des PR de sécurité relues par les mainteneurs d'OSSF Scorecard, Sigma et Falco.</span>
         </p>
 
         <div class="cta reveal" style="--d:320ms">
@@ -390,21 +446,21 @@ footer{position:relative; z-index:1; border-top:1px solid var(--border); padding
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.3-1.7-1.3-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.27.73-1.56-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.2.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg>
             GitHub
           </a>
-          <a class="btn" href="https://github.com/bryand410/llm-sentinel" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg>
-            llm-sentinel
+          <a class="btn" href="https://pypi.org/project/mcp-scrutiny/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 8-4 4 4 4M17 8l4 4-4 4M14 4l-4 16"/></svg>
+            PyPI · mcp-scrutiny
           </a>
         </div>
 
         <div class="stats reveal" style="--d:400ms">
           <div class="stat"><div class="n" data-count="1" data-suffix="+">0</div>
             <div class="l"><span data-lang="en">year of<br>experience</span><span data-lang="fr" hidden>an<br>d'expérience</span></div></div>
+          <div class="stat"><div class="n" data-count="8">0</div>
+            <div class="l"><span data-lang="en">upstream OSS<br>PRs submitted</span><span data-lang="fr" hidden>PR open source<br>soumises</span></div></div>
+          <div class="stat"><div class="n" data-count="514">0</div>
+            <div class="l"><span data-lang="en">public MCP<br>servers scanned</span><span data-lang="fr" hidden>serveurs MCP<br>publics scannés</span></div></div>
           <div class="stat"><div class="n" data-count="2">0</div>
             <div class="l"><span data-lang="en">Oracle<br>certifications</span><span data-lang="fr" hidden>certifications<br>Oracle</span></div></div>
-          <div class="stat"><div class="n" data-count="35">0</div>
-            <div class="l"><span data-lang="en">adversarial<br>test cases</span><span data-lang="fr" hidden>cas de test<br>adversariaux</span></div></div>
-          <div class="stat"><div class="n" data-count="88.6" data-dec="1" data-suffix="%">0</div>
-            <div class="l"><span data-lang="en">bench score,<br>failures published</span><span data-lang="fr" hidden>score du banc,<br>échecs publiés</span></div></div>
         </div>
       </div>
     </div>
@@ -423,42 +479,201 @@ footer{position:relative; z-index:1; border-top:1px solid var(--border); padding
       <div class="proj-grid">
         <article class="card reveal">
           <div class="card-head">
-            <h3>llm-sentinel <span class="chip">Open source · MIT</span></h3>
+            <h3>mcp-scrutiny <span class="chip">PyPI v0.1.7 · Apache-2.0</span></h3>
           </div>
           <p class="lede">
-            <span data-lang="en">A guardrail that classifies a prompt as <em>safe</em> or <em>injection</em> before it reaches the model. Most guardrails are a regex list or an API call to someone else's cloud; this is a small fine-tuned transformer running entirely on your own machine, on CPU — which is the point when the text you screen is the text you were trying not to leak.</span>
-            <span data-lang="fr" hidden>Un garde-fou qui classe un prompt en <em>sûr</em> ou <em>injection</em> avant qu'il n'atteigne le modèle. La plupart des garde-fous sont une liste de regex ou un appel au cloud d'un tiers ; celui-ci est un petit transformer fine-tuné qui tourne entièrement sur ta machine, sur CPU — tout l'intérêt quand le texte filtré est celui qu'on cherchait à ne pas laisser fuiter.</span>
+            <span data-lang="en">A static and semantic security scanner for Model Context Protocol servers: tool poisoning, rug pulls, toxic flows, unpinned packages and cross-server shadowing. Ships as an offline Python package with a trained classifier, SARIF output and zero runtime dependencies.</span>
+            <span data-lang="fr" hidden>Un scanner de sécurité statique et sémantique pour serveurs Model Context Protocol : empoisonnement d'outils, rug pulls, flux toxiques, paquets non épinglés et shadowing inter-serveurs. Publié en paquet Python hors ligne avec classifieur entraîné, sortie SARIF et zéro dépendance.</span>
           </p>
           <div class="kv">
-            <div><span class="k">MODEL</span><span class="v"><span data-lang="en">Fine-tuned 4.4M-param encoder (<code>bert-tiny</code>)</span><span data-lang="fr" hidden>Encodeur 4,4 M de paramètres fine-tuné (<code>bert-tiny</code>)</span></span></div>
-            <div><span class="k">LATENCY</span><span class="v"><span data-lang="en"><b>Under 50 ms</b> per request, CPU only</span><span data-lang="fr" hidden><b>Moins de 50 ms</b> par requête, CPU uniquement</span></span></div>
-            <div><span class="k">BENCH</span><span class="v"><span data-lang="en"><b>88.6 %</b> over 35 cases — the 4 failures are documented</span><span data-lang="fr" hidden><b>88,6 %</b> sur 35 cas — les 4 échecs sont documentés</span></span></div>
+            <div><span class="k">RELEASE</span><span class="v"><span data-lang="en"><b>v0.1.7</b> on PyPI — Trusted Publishing (OIDC), signed CI builds</span><span data-lang="fr" hidden><b>v0.1.7</b> sur PyPI — Trusted Publishing (OIDC), builds CI vérifiés</span></span></div>
+            <div><span class="k">RUNTIME</span><span class="v"><span data-lang="en"><b>0 dependencies</b>, runs 100% offline on CPU</span><span data-lang="fr" hidden><b>0 dépendance</b>, fonctionne à 100 % hors ligne sur CPU</span></span></div>
           </div>
-          <div class="stack"><span>Python</span><span>PyTorch</span><span>FastAPI</span><span>Docker</span><span>pytest</span><span>GitHub Actions</span></div>
-          <a class="link-arrow" href="https://github.com/bryand410/llm-sentinel" target="_blank" rel="noopener">
-            <span data-lang="en">Read the code</span><span data-lang="fr" hidden>Lire le code</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
+          <div class="term">
+            <code><span class="p">$</span> pip install mcp-scrutiny</code>
+            <button class="copy-btn" type="button" onclick="copyCmd(this)" aria-label="Copy install command">copy</button>
+          </div>
+          <div class="stack"><span>Python</span><span>SARIF</span><span>GitHub Actions</span><span>OIDC</span><span>pytest</span></div>
+          <div class="card-actions">
+            <a class="link-arrow" href="https://pypi.org/project/mcp-scrutiny/" target="_blank" rel="noopener">
+              PyPI
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="link-arrow" href="https://github.com/bryand410/mcp-scrutiny" target="_blank" rel="noopener">
+              <span data-lang="en">Source code</span><span data-lang="fr" hidden>Code source</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
         </article>
 
         <article class="card reveal" style="--d:100ms">
           <div class="card-head">
-            <h3>cmg-exploitation</h3>
+            <h3>mcp-survey <span class="chip">Empirical study</span></h3>
           </div>
           <p class="lede">
-            <span data-lang="en">An operations application for an industrial group running four sites — quarrying and concrete. Tracks production, equipment maintenance and field interventions, with role-based access separating operators from management.</span>
-            <span data-lang="fr" hidden>Une application d'exploitation pour un groupe industriel de quatre sites — carrières et centrale à béton. Suivi de la production, de la maintenance des engins et des interventions terrain, avec des accès différenciés entre opérateurs et direction.</span>
+            <span data-lang="en">What public MCP servers actually expose to an LLM — measured from live servers, not asserted from fixtures. Every server is started through <code>npx</code> like a real client, its tools captured and scanned offline. All false-positive classes found are published with their measured impact.</span>
+            <span data-lang="fr" hidden>Ce que les serveurs MCP publics exposent réellement à un LLM — mesuré sur des serveurs réels, pas sur des fixtures. Chaque serveur est lancé via <code>npx</code> comme par un vrai client, ses outils capturés et scannés hors ligne. Toutes les classes de faux positifs trouvées sont publiées avec leur impact mesuré.</span>
           </p>
           <div class="kv">
-            <div><span class="k">SCOPE</span><span class="v"><span data-lang="en">4 sites, production &amp; maintenance</span><span data-lang="fr" hidden>4 sites, production &amp; maintenance</span></span></div>
-            <div><span class="k">ACCESS</span><span class="v"><span data-lang="en">Role-based, operators vs. management</span><span data-lang="fr" hidden>Par rôle, opérateurs vs direction</span></span></div>
+            <div><span class="k">CORPUS</span><span class="v"><span data-lang="en"><b>5,062</b> npm packages catalogued · <b>514</b> with real downloads, all scanned</span><span data-lang="fr" hidden><b>5 062</b> paquets npm répertoriés · <b>514</b> téléchargés, tous scannés</span></span></div>
+            <div><span class="k">SCALE</span><span class="v"><span data-lang="en"><b>12,709</b> tool definitions inspected from 265 responding servers</span><span data-lang="fr" hidden><b>12 709</b> définitions d'outils inspectées sur 265 serveurs répondants</span></span></div>
+            <div><span class="k">RESULT</span><span class="v"><span data-lang="en">165 toxic-flow findings across <b>66 servers</b> + 1 semantic finding</span><span data-lang="fr" hidden>165 flux toxiques sur <b>66 serveurs</b> + 1 résultat sémantique</span></span></div>
           </div>
-          <div class="stack"><span>Python</span><span>PostgreSQL</span><span>Supabase</span></div>
-          <a class="link-arrow" href="https://github.com/bryand410/cmg-exploitation" target="_blank" rel="noopener">
-            <span data-lang="en">See the repository</span><span data-lang="fr" hidden>Voir le dépôt</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
+          <div class="stack"><span>Security research</span><span>MCP protocol</span><span>Data analysis</span><span>Reproducible</span></div>
+          <div class="card-actions">
+            <a class="link-arrow" href="https://github.com/bryand410/mcp-survey/blob/main/docs/2026-11-public-mcp-survey.md" target="_blank" rel="noopener">
+              <span data-lang="en">Read the report</span><span data-lang="fr" hidden>Lire le rapport</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
         </article>
+
+        <article class="card reveal">
+          <div class="card-head">
+            <h3>llm-sentinel <span class="chip">Open source</span></h3>
+          </div>
+          <p class="lede">
+            <span data-lang="en">A guardrail that classifies a prompt as <em>safe</em> or <em>injection</em> before it reaches the model. Instead of a regex list or someone else's cloud API, a small fine-tuned transformer runs entirely on your own machine on CPU — where sensitive text never leaves the host.</span>
+            <span data-lang="fr" hidden>Un garde-fou qui classe un prompt en <em>sûr</em> ou <em>injection</em> avant qu'il n'atteigne le modèle. Plutôt qu'une liste de regex ou une API cloud tierce, un petit transformer fine-tuné tourne sur votre machine en CPU — les données sensibles ne quittent jamais l'hôte.</span>
+          </p>
+          <div class="kv">
+            <div><span class="k">MODEL</span><span class="v"><span data-lang="en">Fine-tuned 4.4M-param encoder (<code>bert-tiny</code>)</span><span data-lang="fr" hidden>Encodeur 4,4 M de paramètres fine-tuné (<code>bert-tiny</code>)</span></span></div>
+            <div><span class="k">LATENCY</span><span class="v"><span data-lang="en"><b>Under 50 ms</b> per request, CPU only</span><span data-lang="fr" hidden><b>Moins de 50 ms</b> par requête, CPU uniquement</span></span></div>
+            <div><span class="k">BENCH</span><span class="v"><span data-lang="en"><b>88.6 %</b> over 35 adversarial cases — the 4 failures documented</span><span data-lang="fr" hidden><b>88,6 %</b> sur 35 cas adversariaux — les 4 échecs documentés</span></span></div>
+          </div>
+          <div class="stack"><span>Python</span><span>PyTorch</span><span>FastAPI</span><span>Docker</span><span>pytest</span><span>GitHub Actions</span></div>
+          <div class="card-actions">
+            <a class="link-arrow" href="https://github.com/bryand410/llm-sentinel" target="_blank" rel="noopener">
+              <span data-lang="en">Read the code</span><span data-lang="fr" hidden>Lire le code</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="card reveal" style="--d:100ms">
+          <div class="card-head">
+            <h3>cmg-exploitation <span class="chip">Production app</span></h3>
+          </div>
+          <p class="lede">
+            <span data-lang="en">An industrial operations application for a four-site quarrying and concrete group (CMG Bandjoun). Tracks production, equipment maintenance and field interventions, backed by PostgreSQL row-level security policies verified per role.</span>
+            <span data-lang="fr" hidden>Une application d'exploitation industrielle pour un groupe de quatre sites carrières et béton (CMG Bandjoun). Suivi de la production, maintenance des engins et interventions terrain, avec sécurité par ligne PostgreSQL (RLS) vérifiée par rôle.</span>
+          </p>
+          <div class="kv">
+            <div><span class="k">SCOPE</span><span class="v"><span data-lang="en">4 sites, production, maintenance &amp; equipment</span><span data-lang="fr" hidden>4 sites, production, maintenance &amp; engins</span></span></div>
+            <div><span class="k">SECURITY</span><span class="v"><span data-lang="en">PostgreSQL <b>RLS</b> policies tested per role (operator, supervisor, management)</span><span data-lang="fr" hidden>Politiques <b>RLS</b> PostgreSQL testées par rôle (opérateur, superviseur, direction)</span></span></div>
+          </div>
+          <div class="stack"><span>JavaScript</span><span>PostgreSQL</span><span>Supabase</span><span>RLS</span><span>SQL</span></div>
+          <div class="card-actions">
+            <a class="link-arrow" href="https://github.com/bryand410/cmg-exploitation" target="_blank" rel="noopener">
+              <span data-lang="en">See the repository</span><span data-lang="fr" hidden>Voir le dépôt</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= OPEN SOURCE ================= -->
+  <section id="oss">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">02 — <span data-lang="en">UPSTREAM OPEN SOURCE</span><span data-lang="fr" hidden>OPEN SOURCE UPSTREAM</span></span>
+        <h2 class="sec-title"><span data-lang="en">Security PRs in upstream projects</span><span data-lang="fr" hidden>PR de sécurité dans des projets upstream</span></h2>
+        <p class="sec-sub">
+          <span data-lang="en">Submitted to supply-chain and detection-engineering projects used across the industry. Written in Go and Sigma/Falco detection logic, reviewed in public by project maintainers.</span>
+          <span data-lang="fr" hidden>Soumises à des projets de chaîne d'approvisionnement logicielle et de détection utilisés dans l'industrie. Écrites en Go et en logique de détection Sigma/Falco, relues publiquement par les mainteneurs.</span>
+        </p>
+      </div>
+
+      <div class="oss-grid">
+        <article class="card oss-card reveal">
+          <div class="oss-top">
+            <span class="repo-pill"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>ossf/scorecard</span>
+            <span class="status-tag open">OPEN · PR #5393</span>
+          </div>
+          <h3><span data-lang="en">Detect untrusted checkouts through repository input and refs</span><span data-lang="fr" hidden>Détecter les checkouts non fiables via input repository et refs</span></h3>
+          <p><span data-lang="en">Catches <code>pull_request_target</code> workflows that checkout fork code via <code>refs/pull/&lt;n&gt;/head</code> or <code>head.sha</code>, while avoiding false positives on branch names resolved in the base repository. 100% test coverage on changed lines.</span><span data-lang="fr" hidden>Détecte les workflows <code>pull_request_target</code> récupérant le code d'un fork via <code>refs/pull/&lt;n&gt;/head</code> ou <code>head.sha</code>, sans faux positifs sur les noms de branche du dépôt de base. Couverture de tests à 100 % sur le code modifié.</span></p>
+          <div class="oss-foot">
+            <div class="stack"><span>Go</span><span>GitHub Actions security</span></div>
+            <a class="oss-link" href="https://github.com/ossf/scorecard/pull/5393" target="_blank" rel="noopener">View PR ↗</a>
+          </div>
+        </article>
+
+        <article class="card oss-card reveal" style="--d:60ms">
+          <div class="oss-top">
+            <span class="repo-pill"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>ossf/scorecard</span>
+            <span class="status-tag draft">DRAFT · PR #5513</span>
+          </div>
+          <h3><span data-lang="en">Treat workflow_run head_branch as a branch name</span><span data-lang="fr" hidden>Traiter head_branch de workflow_run comme un nom de branche</span></h3>
+          <p><span data-lang="en">Fixes a false positive on <code>github.event.workflow_run.head_branch</code> while still flagging commit-bearing expressions (<code>head_sha</code>, <code>head_commit.id</code>). Verified locally by an external contributor; stacked on #5393.</span><span data-lang="fr" hidden>Corrige un faux positif sur <code>github.event.workflow_run.head_branch</code> tout en signalant les expressions de commit (<code>head_sha</code>, <code>head_commit.id</code>). Validé localement par un contributeur externe ; empilée sur #5393.</span></p>
+          <div class="oss-foot">
+            <div class="stack"><span>Go</span><span>CI/CD security</span></div>
+            <a class="oss-link" href="https://github.com/ossf/scorecard/pull/5513" target="_blank" rel="noopener">View PR ↗</a>
+          </div>
+        </article>
+
+        <article class="card oss-card reveal">
+          <div class="oss-top">
+            <span class="repo-pill"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>ossf/scorecard</span>
+            <span class="status-tag open">OPEN · PR #5390</span>
+          </div>
+          <h3><span data-lang="en">Keep looking for central package management past Directory.Build.props</span><span data-lang="fr" hidden>Chercher la gestion centralisée des paquets au-delà de Directory.Build.props</span></h3>
+          <p><span data-lang="en">Fixes the PackageManagerDetection check so MSBuild files further down the tree aren't ignored once a parent <code>Directory.Build.props</code> is found, closing a blind spot in supply-chain checks.</span><span data-lang="fr" hidden>Corrige le check de détection de gestion de paquets pour que les fichiers MSBuild plus profonds ne soient pas ignorés dès qu'un <code>Directory.Build.props</code> parent est trouvé.</span></p>
+          <div class="oss-foot">
+            <div class="stack"><span>Go</span><span>Supply chain</span></div>
+            <a class="oss-link" href="https://github.com/ossf/scorecard/pull/5390" target="_blank" rel="noopener">View PR ↗</a>
+          </div>
+        </article>
+
+        <article class="card oss-card reveal" style="--d:60ms">
+          <div class="oss-top">
+            <span class="repo-pill"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>ossf/scorecard</span>
+            <span class="status-tag open">OPEN · PR #5388</span>
+          </div>
+          <h3><span data-lang="en">Report unknown and misspelled check names as user errors</span><span data-lang="fr" hidden>Signaler les noms de checks inconnus ou mal orthographiés comme erreurs utilisateur</span></h3>
+          <p><span data-lang="en">Stops misspelled <code>--checks</code> flags from silently skipping security checks, turning a silent misconfiguration into an explicit CLI user error.</span><span data-lang="fr" hidden>Empêche une option <code>--checks</code> mal orthographiée d'ignorer silencieusement des contrôles de sécurité, transformant la mauvaise configuration en erreur CLI explicite.</span></p>
+          <div class="oss-foot">
+            <div class="stack"><span>Go</span><span>CLI UX</span></div>
+            <a class="oss-link" href="https://github.com/ossf/scorecard/pull/5388" target="_blank" rel="noopener">View PR ↗</a>
+          </div>
+        </article>
+
+        <article class="card oss-card reveal">
+          <div class="oss-top">
+            <span class="repo-pill"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>SigmaHQ/sigma</span>
+            <span class="status-tag open">OPEN · PR #6543</span>
+          </div>
+          <h3><span data-lang="en">Cover launchctl bootstrap in macOS Launch Agent/Daemon rule</span><span data-lang="fr" hidden>Couvrir launchctl bootstrap dans la règle macOS Launch Agent/Daemon</span></h3>
+          <p><span data-lang="en">Extends a production detection rule to macOS's modern <code>launchctl bootstrap</code> syntax using a spaced selector (<code>' bootstrap '</code>) to avoid false positives on service labels like <code>com.acme.bootstrap</code>. Grounded in the man page.</span><span data-lang="fr" hidden>Étend une règle de détection à la syntaxe moderne <code>launchctl bootstrap</code> de macOS avec un sélecteur délimité par des espaces (<code>' bootstrap '</code>) pour éviter les faux positifs sur des noms de services comme <code>com.acme.bootstrap</code>.</span></p>
+          <div class="oss-foot">
+            <div class="stack"><span>Sigma</span><span>Detection engineering</span></div>
+            <a class="oss-link" href="https://github.com/SigmaHQ/sigma/pull/6543" target="_blank" rel="noopener">View PR ↗</a>
+          </div>
+        </article>
+
+        <article class="card oss-card reveal" style="--d:60ms">
+          <div class="oss-top">
+            <span class="repo-pill"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>falcosecurity/rules</span>
+            <span class="status-tag open">OPEN · PR #397</span>
+          </div>
+          <h3><span data-lang="en">Detect file capabilities set with setcap (MITRE ATT&amp;CK T1548)</span><span data-lang="fr" hidden>Détecter les capabilities fichiers posées par setcap (MITRE T1548)</span></h3>
+          <p><span data-lang="en">Adds a runtime threat-detection rule for privilege escalation via <code>setcap</code> on Linux binaries, contributing to Falco's community runtime security ruleset.</span><span data-lang="fr" hidden>Ajoute une règle de détection runtime pour l'élévation de privilèges via <code>setcap</code> sur binaires Linux, au sein du ruleset officiel de Falco.</span></p>
+          <div class="oss-foot">
+            <div class="stack"><span>Falco</span><span>MITRE ATT&amp;CK</span></div>
+            <a class="oss-link" href="https://github.com/falcosecurity/rules/pull/397" target="_blank" rel="noopener">View PR ↗</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="oss-note reveal">
+        <span data-lang="en">Other PRs submitted upstream:</span><span data-lang="fr" hidden>Autres PR soumises upstream :</span>
+        <a href="https://github.com/google/osv-scanner/pull/3200" target="_blank" rel="noopener">google/osv-scanner #3200</a><span>·</span>
+        <a href="https://github.com/UKGovernmentBEIS/inspect_ai/pull/5895" target="_blank" rel="noopener">inspect_ai #5895</a>
+        <span style="flex:1"></span>
+        <a class="link-arrow" style="font-size:13px" href="https://github.com/pulls?q=is%3Apr+author%3Abryand410+-user%3Abryand410" target="_blank" rel="noopener">
+          <span data-lang="en">All my PRs on GitHub</span><span data-lang="fr" hidden>Toutes mes PR sur GitHub</span> →
+        </a>
       </div>
     </div>
   </section>
@@ -467,7 +682,7 @@ footer{position:relative; z-index:1; border-top:1px solid var(--border); padding
   <section id="experience">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="sec-num">02 — <span data-lang="en">EXPERIENCE</span><span data-lang="fr" hidden>EXPÉRIENCE</span></span>
+        <span class="sec-num">03 — <span data-lang="en">EXPERIENCE</span><span data-lang="fr" hidden>EXPÉRIENCE</span></span>
         <h2 class="sec-title"><span data-lang="en">Where I've worked</span><span data-lang="fr" hidden>Où j'ai travaillé</span></h2>
       </div>
 
@@ -511,7 +726,7 @@ footer{position:relative; z-index:1; border-top:1px solid var(--border); padding
   <section id="skills">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="sec-num">03 — <span data-lang="en">TOOLKIT</span><span data-lang="fr" hidden>OUTILS</span></span>
+        <span class="sec-num">04 — <span data-lang="en">TOOLKIT</span><span data-lang="fr" hidden>OUTILS</span></span>
         <h2 class="sec-title"><span data-lang="en">What I work with</span><span data-lang="fr" hidden>Ce avec quoi je travaille</span></h2>
       </div>
 
@@ -519,7 +734,8 @@ footer{position:relative; z-index:1; border-top:1px solid var(--border); padding
         <div class="card reveal">
           <h4><span data-lang="en">Security</span><span data-lang="fr" hidden>Sécurité</span></h4>
           <div class="stack">
-            <span>Prompt-injection detection</span><span>Jailbreak detection</span><span>LLM attack surfaces</span>
+            <span>Supply-chain security</span><span>MCP &amp; LLM security</span><span>Prompt-injection detection</span>
+            <span>Detection engineering</span><span>Sigma</span><span>Falco</span><span>OSSF Scorecard</span>
             <span>SAST / DAST</span><span>Policy-as-code</span><span>Zero-Trust</span>
             <span>Secrets management</span><span>Vulnerability scanning</span>
           </div>
@@ -534,7 +750,7 @@ footer{position:relative; z-index:1; border-top:1px solid var(--border); padding
         </div>
         <div class="card reveal" style="--d:180ms">
           <h4><span data-lang="en">CI/CD &amp; observability</span><span data-lang="fr" hidden>CI/CD &amp; observabilité</span></h4>
-          <div class="stack"><span>GitLab CI</span><span>GitHub Actions</span><span>Jenkins</span><span>Prometheus</span><span>Grafana</span><span>ELK</span><span>Vault</span><span>Trivy</span></div>
+          <div class="stack"><span>GitLab CI</span><span>GitHub Actions</span><span>OIDC Trusted Publishing</span><span>SARIF</span><span>Jenkins</span><span>Prometheus</span><span>Grafana</span><span>ELK</span><span>Vault</span><span>Trivy</span></div>
         </div>
         <div class="card reveal" style="--d:240ms">
           <h4><span data-lang="en">Programming &amp; data</span><span data-lang="fr" hidden>Programmation &amp; données</span></h4>
@@ -548,7 +764,7 @@ footer{position:relative; z-index:1; border-top:1px solid var(--border); padding
   <section id="credentials">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="sec-num">04 — <span data-lang="en">CREDENTIALS</span><span data-lang="fr" hidden>DIPLÔMES</span></span>
+        <span class="sec-num">05 — <span data-lang="en">CREDENTIALS</span><span data-lang="fr" hidden>DIPLÔMES</span></span>
         <h2 class="sec-title"><span data-lang="en">Education &amp; certifications</span><span data-lang="fr" hidden>Formation &amp; certifications</span></h2>
       </div>
 
@@ -585,23 +801,6 @@ footer{position:relative; z-index:1; border-top:1px solid var(--border); padding
           </div>
         </div>
 
-        <div class="card cert reveal" style="--d:240ms">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v12H4z"/><path d="M8 21h8M12 17v4"/></svg></span>
-          <div>
-            <h3><span data-lang="en">Software Engineer</span><span data-lang="fr" hidden>Software Engineer</span></h3>
-            <p class="meta"><span data-lang="en">Dec 2025</span><span data-lang="fr" hidden>Déc 2025</span></p>
-            <p class="todo"><span data-lang="en">Issuer to confirm.</span><span data-lang="fr" hidden>Organisme émetteur à confirmer.</span></p>
-          </div>
-        </div>
-
-        <div class="card cert reveal" style="--d:300ms">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg></span>
-          <div>
-            <h3>Python (Basic)</h3>
-            <p class="meta"><span data-lang="en">Dec 2025</span><span data-lang="fr" hidden>Déc 2025</span></p>
-            <p class="todo"><span data-lang="en">Issuer to confirm.</span><span data-lang="fr" hidden>Organisme émetteur à confirmer.</span></p>
-          </div>
-        </div>
       </div>
     </div>
   </section>
@@ -632,6 +831,28 @@ footer{position:relative; z-index:1; border-top:1px solid var(--border); padding
 
 <script>
 document.documentElement.classList.add('js');
+
+/* ---------- copy install command ---------- */
+function copyCmd(btn){
+  var text = 'pip install mcp-scrutiny';
+  function done(){
+    var old = btn.textContent;
+    btn.textContent = 'copied';
+    setTimeout(function(){ btn.textContent = old; }, 1600);
+  }
+  if (navigator.clipboard && window.isSecureContext){
+    navigator.clipboard.writeText(text).then(done, function(){ fallbackCopy(text, done); });
+  } else {
+    fallbackCopy(text, done);
+  }
+}
+function fallbackCopy(text, cb){
+  var ta = document.createElement('textarea');
+  ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.select();
+  try { document.execCommand('copy'); } catch(e){}
+  document.body.removeChild(ta); cb();
+}
 
 /* ---------- theme ---------- */
 var SUN = '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>';
