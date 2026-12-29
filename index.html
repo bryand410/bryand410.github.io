@@ -616,13 +616,13 @@ footer{position:relative; z-index:1; border-top:1px solid var(--border); padding
         <article class="card oss-card reveal">
           <div class="oss-top">
             <span class="repo-pill"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>ossf/scorecard</span>
-            <span class="status-tag open">OPEN · PR #5390</span>
+            <span class="status-tag open">CO-AUTHORED · PR #5348</span>
           </div>
-          <h3><span data-lang="en">Keep looking for central package management past Directory.Build.props</span><span data-lang="fr" hidden>Chercher la gestion centralisée des paquets au-delà de Directory.Build.props</span></h3>
-          <p><span data-lang="en">Fixes the PackageManagerDetection check so MSBuild files further down the tree aren't ignored once a parent <code>Directory.Build.props</code> is found, closing a blind spot in supply-chain checks.</span><span data-lang="fr" hidden>Corrige le check de détection de gestion de paquets pour que les fichiers MSBuild plus profonds ne soient pas ignorés dès qu'un <code>Directory.Build.props</code> parent est trouvé.</span></p>
+          <h3><span data-lang="en">Fix NuGet central package management across props layouts</span><span data-lang="fr" hidden>Corriger la gestion centralisée NuGet entre layouts props</span></h3>
+          <p><span data-lang="en">Collaborative fix: my regression test was folded into #5348 by the issue author with <code>Co-authored-by</code> credit, covering both <code>Directory.Build.props</code> and <code>Directory.Packages.props</code> orders in one upstream review.</span><span data-lang="fr" hidden>Correctif collaboratif : mon test de régression a été intégré à #5348 par l'auteur de l'issue avec crédit <code>Co-authored-by</code>, couvrant les deux ordres <code>Directory.Build.props</code> et <code>Directory.Packages.props</code>.</span></p>
           <div class="oss-foot">
-            <div class="stack"><span>Go</span><span>Supply chain</span></div>
-            <a class="oss-link" href="https://github.com/ossf/scorecard/pull/5390" target="_blank" rel="noopener">View PR ↗</a>
+            <div class="stack"><span>Go</span><span>Team collaboration</span></div>
+            <a class="oss-link" href="https://github.com/ossf/scorecard/pull/5348" target="_blank" rel="noopener">View PR ↗</a>
           </div>
         </article>
 
@@ -642,10 +642,10 @@ footer{position:relative; z-index:1; border-top:1px solid var(--border); padding
         <article class="card oss-card reveal">
           <div class="oss-top">
             <span class="repo-pill"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>SigmaHQ/sigma</span>
-            <span class="status-tag open">OPEN · PR #6543</span>
+            <span class="status-tag open">IN REVIEW · PR #6543</span>
           </div>
           <h3><span data-lang="en">Cover launchctl bootstrap in macOS Launch Agent/Daemon rule</span><span data-lang="fr" hidden>Couvrir launchctl bootstrap dans la règle macOS Launch Agent/Daemon</span></h3>
-          <p><span data-lang="en">Extends a production detection rule to macOS's modern <code>launchctl bootstrap</code> syntax using a spaced selector (<code>' bootstrap '</code>) to avoid false positives on service labels like <code>com.acme.bootstrap</code>. Grounded in the man page.</span><span data-lang="fr" hidden>Étend une règle de détection à la syntaxe moderne <code>launchctl bootstrap</code> de macOS avec un sélecteur délimité par des espaces (<code>' bootstrap '</code>) pour éviter les faux positifs sur des noms de services comme <code>com.acme.bootstrap</code>.</span></p>
+          <p><span data-lang="en">Extends a production detection rule to macOS's modern <code>launchctl bootstrap</code> syntax using a spaced selector (<code>' bootstrap '</code>) to avoid false positives on service labels like <code>com.acme.bootstrap</code>. All 15 CI checks pass and the PR is in maintainer review.</span><span data-lang="fr" hidden>Étend une règle de détection à la syntaxe moderne <code>launchctl bootstrap</code> de macOS avec un sélecteur délimité par des espaces (<code>' bootstrap '</code>) pour éviter les faux positifs sur des noms de services comme <code>com.acme.bootstrap</code>. Les 15 contrôles CI passent ; revue mainteneur en cours.</span></p>
           <div class="oss-foot">
             <div class="stack"><span>Sigma</span><span>Detection engineering</span></div>
             <a class="oss-link" href="https://github.com/SigmaHQ/sigma/pull/6543" target="_blank" rel="noopener">View PR ↗</a>
@@ -667,9 +667,9 @@ footer{position:relative; z-index:1; border-top:1px solid var(--border); padding
       </div>
 
       <div class="oss-note reveal">
-        <span data-lang="en">Other PRs submitted upstream:</span><span data-lang="fr" hidden>Autres PR soumises upstream :</span>
-        <a href="https://github.com/google/osv-scanner/pull/3200" target="_blank" rel="noopener">google/osv-scanner #3200</a><span>·</span>
-        <a href="https://github.com/UKGovernmentBEIS/inspect_ai/pull/5895" target="_blank" rel="noopener">inspect_ai #5895</a>
+        <span data-lang="en">Active in project communities (reviews &amp; working groups):</span><span data-lang="fr" hidden>Actif dans les communautés (revues &amp; groupes de travail) :</span>
+        <a href="https://slack.openssf.org/" target="_blank" rel="noopener">OpenSSF #scorecard</a><span>·</span>
+        <a href="https://slack.k8s.io/" target="_blank" rel="noopener">Kubernetes #falco</a>
         <span style="flex:1"></span>
         <a class="link-arrow" style="font-size:13px" href="https://github.com/pulls?q=is%3Apr+author%3Abryand410+-user%3Abryand410" target="_blank" rel="noopener">
           <span data-lang="en">All my PRs on GitHub</span><span data-lang="fr" hidden>Toutes mes PR sur GitHub</span> →
